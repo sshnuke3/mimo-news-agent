@@ -1,0 +1,28 @@
+# 配置文件
+mimo:
+  api_key: "your-mimo-api-key-here"
+  api_base: "https://api.mimimo.com/v1"
+
+# 模型配置
+models:
+  fetcher: "MiMo-V2.5-Lite"
+  filter: "MiMo-V2.5-Pro"
+  analyzer: "MiMo-V2.5-Pro"
+  writer: "MiMo-V2.5-Pro"
+
+# 筛选阈值
+filter:
+  quality_threshold: 0.6
+  relevance_threshold: 0.5
+  max_news_count: 50
+
+# 输出配置
+output:
+  format: "markdown"
+  directory: "./output"
+  filename_template: "AI日报_{date}.md"
+
+# 调度配置
+scheduler:
+  daily_hour: 8
+  timezone: "Asia/Shanghai"
